@@ -43,3 +43,15 @@ Console.WriteLine();
 
 
 Console.WriteLine("3. Aggregációs statisztikák:");
+int osszUtas = jaratok.Sum(j => j.UtasokSzama);
+double atlagjegyAr = Math.Round(jaratok.Average(j => j.JegyArEur), 1);
+int leghosszabbJarat = jaratok.Max(j => j.TavolsagKm);
+int legrovidebbJarat = jaratok.Min(j => j.TavolsagKm);
+Console.WriteLine($"Összes utas: {osszUtas}");
+Console.WriteLine($"Átlagos jegyár: {atlagjegyAr} EUR");
+Console.WriteLine($"Leghosszabb távolság: {leghosszabbJarat} km");
+Console.WriteLine($"Legrovidebb távolság: {legrovidebbJarat} km");
+Console.WriteLine();
+
+
+Console.WriteLine("4. Elemkeresés és szélsőértékek:");
