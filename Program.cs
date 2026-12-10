@@ -55,3 +55,19 @@ Console.WriteLine();
 
 
 Console.WriteLine("4. Elemkeresés és szélsőértékek:");
+int legdragabbJaratAr = jaratok.Max(j => j.JegyArEur);
+var legdragabbJarat = jaratok.First(j => j.JegyArEur == legdragabbJaratAr);
+Console.WriteLine($"Legdragabb járat: {legdragabbJarat.JaratSzam} - {legdragabbJarat.Celallomas} {legdragabbJaratAr} EUR");
+int legkevesebbutas = jaratok.Min(j => j.UtasokSzama);
+var legkevesebbutasJarat = jaratok.First(j => j.UtasokSzama == legkevesebbutas);
+Console.WriteLine($"Legkevesebb utas: {legkevesebbutasJarat.JaratSzam} - {legkevesebbutasJarat.Legitarsasag} {legkevesebbutas} utas");
+
+var keresett = jaratok.FirstOrDefault(j => j.JaratSzam == "AF-807");
+if (keresett != null)
+{
+    Console.WriteLine($"Keresett járat: {keresett}");
+}
+else
+{
+    Console.WriteLine("Nincs ilyen járat.");
+}
