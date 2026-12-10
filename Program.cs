@@ -100,3 +100,7 @@ else
 {
     Console.WriteLine("Szerepel Bécs a célállomások között: Nem szerepel");
 }
+
+
+Console.WriteLine("6. Légitársaságonkénti összesítés:");
+var tarsasagosszesites = Where(j => j)
