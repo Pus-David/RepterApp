@@ -71,3 +71,32 @@ else
 {
     Console.WriteLine("Nincs ilyen járat.");
 }
+
+
+Console.WriteLine("5. Logikai vizsgálatok:");
+if (jaratok.Any (j=> j.UtasokSzama > 200))
+{
+    Console.WriteLine("Van legalább 200 fős járat: Igen.");
+}
+else
+{
+    Console.WriteLine("Van legalább 200 fős járat: Nem.");
+}
+
+if(jaratok.All(j => j.TavolsagKm > 500))
+{
+    Console.WriteLine("minden járat 500 km feletti: Igen.");
+}
+else
+{
+    Console.WriteLine("minden járat 500 km feletti: Nem.");
+}
+
+if(jaratok.Any(j => j.Celallomas == "Bécs"))
+{
+    Console.WriteLine("Szerepel Bécs a célállomások között: Igen szerepel");
+}
+else
+{
+    Console.WriteLine("Szerepel Bécs a célállomások között: Nem szerepel");
+}
